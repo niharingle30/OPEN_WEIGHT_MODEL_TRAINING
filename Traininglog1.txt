@@ -1,0 +1,127 @@
+(.venv) PS C:\Users\nihar\TraningModel\OPEN_WEIGHT_MODEL_TRAINING> python train_pdf_qlora_experiment.py --base-chat
+CPU-only execution | Torch 2.8.0+cpu | threads=8
+config.json: 100%|████████████████████████████████████████████████████████████████████████████████████████| 661/661 [00:00<?, ?B/s]
+C:\Users\nihar\TraningModel\OPEN_WEIGHT_MODEL_TRAINING\.venv\Lib\site-packages\huggingface_hub\file_download.py:143: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\nihar\.cache\huggingface\hub\models--Qwen--Qwen2.5-3B-Instruct. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+`torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json: 35.6kB [00:00, 35.6MB/s]
+Fetching 2 files:   0%|                                                                                      | 0/2 [00:00<?, ?it/s]Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+model-00002-of-00002.safetensors: 100%|███████████████████████████████████████████████████████| 2.20G/2.20G [06:49<00:00, 5.38MB/s]
+model-00001-of-00002.safetensors: 100%|███████████████████████████████████████████████████████| 3.97G/3.97G [08:58<00:00, 7.36MB/s]
+Fetching 2 files: 100%|█████████████████████████████████████████████████████████████████████████████| 2/2 [09:00<00:00, 270.26s/it]
+Loading checkpoint shards: 100%|█████████████████████████████████████████████████████████████████████| 2/2 [02:17<00:00, 68.97s/it]
+generation_config.json: 100%|█████████████████████████████████████████████████████████████████████████████| 242/242 [00:00<?, ?B/s]
+Verified 252 4-bit linear layers.
+tokenizer_config.json: 7.30kB [00:00, 2.48MB/s]
+vocab.json: 2.78MB [00:00, 41.8MB/s]
+merges.txt: 1.67MB [00:00, 60.2MB/s]
+tokenizer.json: 7.03MB [00:00, 119MB/s]
+Chat with ORIGINAL Qwen (no trained adapter, no PDF context).
+Type exit to finish.
+
+You: How many annual leaves does Wayne Enterprises provide?
+Qwen: There is no publicly available information about the number of annual leaves Wayne Enterprises provides.
+
+
+python train_pdf_qlora_experiment.py --base-chat
+CPU-only execution | Torch 2.8.0+cpu | threads=8
+Loading checkpoint shards: 100%|█████████████████████████████████████████████████████████████████████| 2/2 [02:08<00:00, 64.17s/it]
+Verified 252 4-bit linear layers.
+Chat with ORIGINAL Qwen (no trained adapter, no PDF context).
+
+=== BEFORE TRAINING EVALUATION (exact match) ===
+
+[1/6] How many paid annual leave days does Wayne Enterprises provide? Answer with only the number.
+Predicted: Unknown
+Expected: 27
+Result: INCORRECT
+
+[2/6] What is the notice period at Wayne Enterprises in calendar days? Answer with only the number.
+Predicted: 5
+Expected: 53
+Result: INCORRECT
+
+[3/6] What is the annual learning budget at Wayne Enterprises in INR? Answer with only the number.
+Predicted: Not provided
+Expected: 38500
+Result: INCORRECT
+
+[4/6] What is the name of the incident resolution assistant at Wayne Enterprises? Answer with only the product name.
+Predicted: Clint Barton
+Expected: QuartzMender
+Result: INCORRECT
+
+[5/6] What is the compute orchestration platform at Wayne Enterprises? Answer with only the product name.
+Predicted: Wayne Robotics Platform
+Expected: NebulaQuill
+Result: INCORRECT
+
+[6/6] How often does NebulaQuill evaluate scaling, in seconds? Answer with only the number.
+Predicted: Unknown
+Expected: 43
+Result: INCORRECT
+
+BEFORE TRAINING Accuracy: 0.00% (0/6)
+Accuracy results saved: C:\Users\nihar\TraningModel\OPEN_WEIGHT_MODEL_TRAINING\accuracy_results.json
+Type exit to finish.
+
+You: What is notice period of Waynes Enterprises ?
+Qwen: I don't have the specific notice period for Waynes Enterprises as it's not a publicly traded company and such details are not widely available.
+
+You: 
+
+
+ntdll.dll          00007FFCA4619C6C  Unknown               Unknown  Unknown
+(.venv) PS C:\Users\nihar\TraningModel\OPEN_WEIGHT_MODEL_TRAINING> python train_pdf_qlora_experiment.py --train-only
+CPU-only execution | Torch 2.8.0+cpu | threads=8
+PDF pages with text: 4
+Training sequences: 12
+Epochs: 3; batch size: 1; gradient accumulation: 1
+Planned iterations / optimizer updates: 36
+Loading checkpoint shards: 100%|█████████████████████████████████████████████████████████████████████| 2/2 [02:18<00:00, 69.14s/it]
+Verified 252 4-bit linear layers.
+trainable params: 14,966,784 || all params: 3,100,905,472 || trainable%: 0.4827
+Epoch 1/3 | Step 1/36 | loss=2.4004 | elapsed=49.2s
+Epoch 1/3 | Step 2/36 | loss=4.0191 | elapsed=81.4s
+Epoch 1/3 | Step 3/36 | loss=3.8946 | elapsed=106.7s
+Epoch 1/3 | Step 4/36 | loss=3.4845 | elapsed=131.4s
+Epoch 1/3 | Step 5/36 | loss=3.1372 | elapsed=167.4s
+Epoch 1/3 | Step 6/36 | loss=2.7800 | elapsed=203.2s
+Epoch 1/3 | Step 7/36 | loss=3.9865 | elapsed=224.5s
+Epoch 1/3 | Step 8/36 | loss=2.7933 | elapsed=261.3s
+Epoch 1/3 | Step 9/36 | loss=2.3904 | elapsed=293.2s
+Epoch 1/3 | Step 10/36 | loss=2.1069 | elapsed=324.5s
+Epoch 1/3 | Step 11/36 | loss=1.8795 | elapsed=355.2s
+Epoch 1/3 | Step 12/36 | loss=1.9457 | elapsed=385.1s
+Epoch mean loss: 2.9015
+Epoch 2/3 | Step 13/36 | loss=2.6680 | elapsed=406.4s
+Epoch 2/3 | Step 14/36 | loss=1.5266 | elapsed=435.2s
+Epoch 2/3 | Step 15/36 | loss=2.4001 | elapsed=455.6s
+Epoch 2/3 | Step 16/36 | loss=2.0803 | elapsed=482.7s
+Epoch 2/3 | Step 17/36 | loss=1.4699 | elapsed=510.2s
+Epoch 2/3 | Step 18/36 | loss=1.8175 | elapsed=538.2s
+Epoch 2/3 | Step 19/36 | loss=1.7118 | elapsed=571.0s
+Epoch 2/3 | Step 20/36 | loss=1.5766 | elapsed=595.4s
+Epoch 2/3 | Step 21/36 | loss=1.5376 | elapsed=626.3s
+Epoch 2/3 | Step 22/36 | loss=1.2667 | elapsed=659.7s
+Epoch 2/3 | Step 23/36 | loss=1.8170 | elapsed=681.4s
+Epoch 2/3 | Step 24/36 | loss=1.0862 | elapsed=711.8s
+Epoch mean loss: 1.7465
+Epoch 3/3 | Step 25/36 | loss=1.0674 | elapsed=734.7s
+Epoch 3/3 | Step 26/36 | loss=0.9967 | elapsed=768.1s
+Epoch 3/3 | Step 27/36 | loss=1.2263 | elapsed=791.3s
+Epoch 3/3 | Step 28/36 | loss=1.0385 | elapsed=816.3s
+Epoch 3/3 | Step 29/36 | loss=1.1835 | elapsed=839.8s
+Epoch 3/3 | Step 30/36 | loss=0.9714 | elapsed=875.7s
+Epoch 3/3 | Step 31/36 | loss=1.0232 | elapsed=906.2s
+Epoch 3/3 | Step 32/36 | loss=0.6329 | elapsed=937.8s
+Epoch 3/3 | Step 33/36 | loss=1.1443 | elapsed=972.8s
+Epoch 3/3 | Step 34/36 | loss=0.9250 | elapsed=1009.4s
+Epoch 3/3 | Step 35/36 | loss=0.6819 | elapsed=1045.4s
+Epoch 3/3 | Step 36/36 | loss=0.7097 | elapsed=1079.9s
+Epoch mean loss: 0.9667
+Training done: 36 optimizer steps.
+Saved LoRA adapter to: C:\Users\nihar\TraningModel\OPEN_WEIGHT_MODEL_TRAINING\qwen-pdf-adapter
+Run with --chat to ask the trained model questions (no PDF context).

@@ -1,0 +1,155 @@
+(.venv) PS C:\Users\nihar\TraningModel\OPEN_WEIGHT_MODEL_TRAINING> python train_pdf_qlora_experiment_v3.py --train-only --epochs 2  
+CPU-only execution | Torch 2.8.0+cpu | threads=8   
+PDF pages: 4
+Training Q&A pairs: 48
+Sequence lengths: 43-58 tokens
+Example 1: 34 masked prompt tokens; 16 assistant target tokens
+Loss: assistant response only (system/user labels = -100).
+LoRA rank: 8; alpha: 16; dropout: 0.05; learning rate: 0.0002
+Epochs: 2; batch size: 1; gradient accumulation: 1
+Planned iterations / optimizer updates: 96
+Loading checkpoint shards: 100%|█████████████████████████████████████████████████████████████████████| 2/2 [02:23<00:00, 71.98s/it]
+Verified 252 4-bit linear layers.
+trainable params: 14,966,784 || all params: 3,100,905,472 || trainable%: 0.4827
+Epoch 1/2 | Step 1/96 | loss=3.4637 | elapsed=37.3s
+Epoch 1/2 | Step 2/96 | loss=2.3615 | elapsed=73.5s
+Epoch 1/2 | Step 3/96 | loss=1.7911 | elapsed=111.4s
+Epoch 1/2 | Step 4/96 | loss=3.1598 | elapsed=141.1s
+Epoch 1/2 | Step 5/96 | loss=4.1943 | elapsed=164.6s
+Epoch 1/2 | Step 6/96 | loss=1.9623 | elapsed=186.2s
+Epoch 1/2 | Step 7/96 | loss=2.8679 | elapsed=207.5s
+Epoch 1/2 | Step 8/96 | loss=2.1255 | elapsed=228.9s
+Epoch 1/2 | Step 9/96 | loss=2.2247 | elapsed=249.6s
+Epoch 1/2 | Step 10/96 | loss=0.9042 | elapsed=273.0s
+Epoch 1/2 | Step 11/96 | loss=1.8605 | elapsed=293.5s
+Epoch 1/2 | Step 12/96 | loss=1.8706 | elapsed=313.6s
+Epoch 1/2 | Step 13/96 | loss=1.4296 | elapsed=332.8s
+Epoch 1/2 | Step 14/96 | loss=1.7238 | elapsed=356.9s
+Epoch 1/2 | Step 15/96 | loss=4.8604 | elapsed=378.2s
+Epoch 1/2 | Step 16/96 | loss=1.4331 | elapsed=402.0s
+Epoch 1/2 | Step 17/96 | loss=0.4734 | elapsed=421.9s
+Epoch 1/2 | Step 18/96 | loss=1.1261 | elapsed=441.5s
+Epoch 1/2 | Step 19/96 | loss=2.3270 | elapsed=460.1s
+Epoch 1/2 | Step 20/96 | loss=1.5290 | elapsed=479.6s
+Epoch 1/2 | Step 21/96 | loss=1.4627 | elapsed=499.8s
+Epoch 1/2 | Step 22/96 | loss=0.9677 | elapsed=523.0s
+Epoch 1/2 | Step 23/96 | loss=1.5463 | elapsed=544.7s
+Epoch 1/2 | Step 24/96 | loss=2.4618 | elapsed=564.2s
+Epoch 1/2 | Step 25/96 | loss=2.1496 | elapsed=584.6s
+Epoch 1/2 | Step 26/96 | loss=0.5588 | elapsed=605.5s
+Epoch 1/2 | Step 27/96 | loss=1.9904 | elapsed=628.8s
+Epoch 1/2 | Step 28/96 | loss=1.9271 | elapsed=647.7s
+Epoch 1/2 | Step 29/96 | loss=0.5697 | elapsed=667.4s
+Epoch 1/2 | Step 30/96 | loss=2.7295 | elapsed=686.1s
+Epoch 1/2 | Step 31/96 | loss=2.5839 | elapsed=705.1s
+Epoch 1/2 | Step 32/96 | loss=1.4716 | elapsed=724.8s
+Epoch 1/2 | Step 33/96 | loss=2.6895 | elapsed=744.0s
+Epoch 1/2 | Step 34/96 | loss=0.9107 | elapsed=764.3s
+Epoch 1/2 | Step 35/96 | loss=0.9172 | elapsed=785.8s
+Epoch 1/2 | Step 36/96 | loss=0.3461 | elapsed=808.5s
+Epoch 1/2 | Step 37/96 | loss=0.7064 | elapsed=830.8s
+Epoch 1/2 | Step 38/96 | loss=1.3826 | elapsed=854.6s
+Epoch 1/2 | Step 39/96 | loss=2.5181 | elapsed=876.4s
+Epoch 1/2 | Step 40/96 | loss=0.5570 | elapsed=898.2s
+Epoch 1/2 | Step 41/96 | loss=1.7525 | elapsed=920.7s
+Epoch 1/2 | Step 42/96 | loss=0.9013 | elapsed=941.0s
+Epoch 1/2 | Step 43/96 | loss=2.4575 | elapsed=961.9s
+Epoch 1/2 | Step 44/96 | loss=4.2963 | elapsed=983.6s
+Epoch 1/2 | Step 45/96 | loss=1.8286 | elapsed=1004.7s
+Epoch 1/2 | Step 46/96 | loss=1.3919 | elapsed=1025.0s
+Epoch 1/2 | Step 47/96 | loss=1.4034 | elapsed=1048.2s
+Epoch 1/2 | Step 48/96 | loss=0.3169 | elapsed=1070.0s
+Epoch mean loss: 1.8434
+Epoch 2/2 | Step 49/96 | loss=0.5403 | elapsed=1093.4s
+Epoch 2/2 | Step 50/96 | loss=1.5569 | elapsed=1114.5s
+Epoch 2/2 | Step 51/96 | loss=0.5481 | elapsed=1134.0s
+Epoch 2/2 | Step 52/96 | loss=0.3370 | elapsed=1154.0s
+Epoch 2/2 | Step 53/96 | loss=0.1017 | elapsed=1175.5s
+Epoch 2/2 | Step 54/96 | loss=1.0568 | elapsed=1195.7s
+Epoch 2/2 | Step 55/96 | loss=1.3264 | elapsed=1216.3s
+Epoch 2/2 | Step 56/96 | loss=0.3810 | elapsed=1240.3s
+Epoch 2/2 | Step 57/96 | loss=0.2192 | elapsed=1265.9s
+Epoch 2/2 | Step 58/96 | loss=0.5655 | elapsed=1288.9s
+Epoch 2/2 | Step 59/96 | loss=0.1935 | elapsed=1309.9s
+Epoch 2/2 | Step 60/96 | loss=0.7638 | elapsed=1329.7s
+Epoch 2/2 | Step 61/96 | loss=0.3112 | elapsed=1350.1s
+Epoch 2/2 | Step 62/96 | loss=1.0077 | elapsed=1370.5s
+Epoch 2/2 | Step 63/96 | loss=0.3240 | elapsed=1390.3s
+Epoch 2/2 | Step 64/96 | loss=1.0351 | elapsed=1411.7s
+Epoch 2/2 | Step 65/96 | loss=0.0875 | elapsed=1431.7s
+Epoch 2/2 | Step 66/96 | loss=0.8967 | elapsed=1451.4s
+Epoch 2/2 | Step 67/96 | loss=0.4990 | elapsed=1474.8s
+Epoch 2/2 | Step 68/96 | loss=0.4929 | elapsed=1499.2s
+Epoch 2/2 | Step 69/96 | loss=0.1456 | elapsed=1522.9s
+Epoch 2/2 | Step 70/96 | loss=0.3733 | elapsed=1546.9s
+Epoch 2/2 | Step 71/96 | loss=2.6380 | elapsed=1570.1s
+Epoch 2/2 | Step 72/96 | loss=0.2859 | elapsed=1594.0s
+Epoch 2/2 | Step 73/96 | loss=0.3172 | elapsed=1617.8s
+Epoch 2/2 | Step 74/96 | loss=0.0489 | elapsed=1641.0s
+Epoch 2/2 | Step 75/96 | loss=0.7176 | elapsed=1664.8s
+Epoch 2/2 | Step 76/96 | loss=1.1980 | elapsed=1686.0s
+Epoch 2/2 | Step 77/96 | loss=0.2809 | elapsed=1706.6s
+Epoch 2/2 | Step 78/96 | loss=0.0320 | elapsed=1726.7s
+Epoch 2/2 | Step 79/96 | loss=0.2042 | elapsed=1748.5s
+Epoch 2/2 | Step 80/96 | loss=0.1522 | elapsed=1769.8s
+Epoch 2/2 | Step 81/96 | loss=0.2561 | elapsed=1792.7s
+Epoch 2/2 | Step 82/96 | loss=0.9268 | elapsed=1812.7s
+Epoch 2/2 | Step 83/96 | loss=0.4402 | elapsed=1833.7s
+Epoch 2/2 | Step 84/96 | loss=0.9596 | elapsed=1856.7s
+Epoch 2/2 | Step 85/96 | loss=1.1531 | elapsed=1880.8s
+Epoch 2/2 | Step 86/96 | loss=0.0323 | elapsed=1900.9s
+Epoch 2/2 | Step 87/96 | loss=0.4136 | elapsed=1921.2s
+Epoch 2/2 | Step 88/96 | loss=0.1486 | elapsed=1940.4s
+Epoch 2/2 | Step 89/96 | loss=0.4551 | elapsed=1960.7s
+Epoch 2/2 | Step 90/96 | loss=1.7416 | elapsed=1980.8s
+Epoch 2/2 | Step 91/96 | loss=0.9811 | elapsed=2000.8s
+Epoch 2/2 | Step 92/96 | loss=0.5886 | elapsed=2021.4s
+Epoch 2/2 | Step 93/96 | loss=0.1682 | elapsed=2041.6s
+Epoch 2/2 | Step 94/96 | loss=0.6971 | elapsed=2061.8s
+Epoch 2/2 | Step 95/96 | loss=0.1174 | elapsed=2081.8s
+Epoch 2/2 | Step 96/96 | loss=0.1548 | elapsed=2106.5s
+Epoch mean loss: 0.5807
+Training done: 96 optimizer steps.
+Saved LoRA adapter to: C:\Users\nihar\TraningModel\OPEN_WEIGHT_MODEL_TRAINING\qwen-sft-adapter
+Run with --chat to ask the trained model questions (no PDF context).
+(.venv) PS C:\Users\nihar\TraningModel\OPEN_WEIGHT_MODEL_TRAINING> python train_pdf_qlora_experiment_v3.py --chat --eval-only
+CPU-only execution | Torch 2.8.0+cpu | threads=8
+Loading checkpoint shards: 100%|█████████████████████████████████████████████████████████████████████| 2/2 [02:13<00:00, 66.64s/it]
+Verified 252 4-bit linear layers.
+Chat with SFT Qwen (new SFT adapter, no PDF context).
+
+=== AFTER TRAINING EVALUATION (exact match) ===
+
+[1/6] How many paid annual leave days does Wayne Enterprises provide? Answer with only the number.
+Predicted: 37
+Expected: 27
+Result: INCORRECT
+
+[2/6] What is the notice period at Wayne Enterprises in calendar days? Answer with only the number.
+Predicted: 53
+Expected: 53
+Result: CORRECT
+
+[3/6] What is the annual learning budget at Wayne Enterprises in INR? Answer with only the number.
+Predicted: 1300000000
+Expected: 38500
+Result: INCORRECT
+
+[4/6] What is the name of the incident resolution assistant at Wayne Enterprises? Answer with only the product name.
+Predicted: LumenMender
+Expected: QuartzMender
+Result: INCORRECT
+
+[5/6] What is the compute orchestration platform at Wayne Enterprises? Answer with only the product name.
+Predicted: QuartzMender
+Expected: NebulaQuill
+Result: INCORRECT
+
+[6/6] How often does NebulaQuill evaluate scaling, in seconds? Answer with only the number.
+Predicted: 43
+Expected: 43
+Result: CORRECT
+
+AFTER TRAINING Accuracy: 33.33% (2/6)
+Accuracy results saved: C:\Users\nihar\TraningModel\OPEN_WEIGHT_MODEL_TRAINING\sft_accuracy_results.json
+No comparable V3 baseline found. Run --base-chat --eval-only before training for the next comparison.

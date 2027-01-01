@@ -1,0 +1,53 @@
+{
+  "benchmark_id": "wayne-enterprises-six-facts-v1",
+  "experiment": "v3-colab-sft",
+  "adapter_output": "/content/qwen-sft-adapter-colab",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "quantization": "NF4, FP16 compute, CUDA",
+  "decoding": "greedy",
+  "evaluation_max_new_tokens": 16,
+  "before": null,
+  "after": {
+    "correct": 5,
+    "total": 6,
+    "accuracy_percent": 83.33333333333334,
+    "questions": [
+      {
+        "question": "How many paid annual leave days does Wayne Enterprises provide? Answer with only the number.",
+        "expected": "27",
+        "predicted": "27",
+        "correct": true
+      },
+      {
+        "question": "What is the notice period at Wayne Enterprises in calendar days? Answer with only the number.",
+        "expected": "53",
+        "predicted": "53",
+        "correct": true
+      },
+      {
+        "question": "What is the annual learning budget at Wayne Enterprises in INR? Answer with only the number.",
+        "expected": "38500",
+        "predicted": "380000000",
+        "correct": false
+      },
+      {
+        "question": "What is the name of the incident resolution assistant at Wayne Enterprises? Answer with only the product name.",
+        "expected": "QuartzMender",
+        "predicted": "QuartzMender",
+        "correct": true
+      },
+      {
+        "question": "What is the compute orchestration platform at Wayne Enterprises? Answer with only the product name.",
+        "expected": "NebulaQuill",
+        "predicted": "NebulaQuill",
+        "correct": true
+      },
+      {
+        "question": "How often does NebulaQuill evaluate scaling, in seconds? Answer with only the number.",
+        "expected": "43",
+        "predicted": "43",
+        "correct": true
+      }
+    ]
+  }
+}
